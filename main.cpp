@@ -8,12 +8,12 @@
 // =====================================================
 
 // ---------------- WIFI CONFIGURATION ----------------
-#define WIFI_SSID "chair"
-#define WIFI_PASSWORD "12345678"
+#define WIFI_SSID "your_username"
+#define WIFI_PASSWORD "your_password"
 
 // -------------- FIREBASE CONFIGURATION --------------
-#define API_KEY "AIzaSyDG3Xk7pdvI8dcMqNaWDspoRUR4--yf94k"
-#define FIREBASE_PROJECT_ID "chairposture" 
+#define API_KEY "your api"
+#define FIREBASE_PROJECT_ID "your id" 
 
 // Firebase objects
 FirebaseData fbdo;
