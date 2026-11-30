@@ -17,6 +17,15 @@ flowchart TD
 - The firmware distinguishes empty-seat, partial-occupancy and backrest-distance states.
 - The cloud update logic publishes on changes in the reported readings.
 
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| ESP32 DevKit | Sensor and alert controller | PlatformIO esp32dev |
+| Four IR modules | Seat contact inputs | FC-51 modules listed in project notes |
+| HC-SR04 | Backrest distance | Ultrasonic sensor documented in project notes |
+| Active buzzer | Local sound feedback | Module named in project notes |
+
 ## Pin assignments
 
 | Board | Signal | Pin | Notes |
@@ -38,3 +47,12 @@ flowchart TD
 ## Configuration notes
 
 - The pin map reflects the esp32dev firmware and is a firmware assignment table, without power or interface voltage specifications.
+
+## Release notes
+
+- The public bench copy keeps the IR, ultrasonic, and buzzer behavior. It logs changes over serial and omits the original Wi-Fi and Firestore account integration.
+
+## Source files
+
+- [source/reviewed-firmware/platformio.ini](../source/reviewed-firmware/platformio.ini)
+- [source/reviewed-firmware/src/main.cpp](../source/reviewed-firmware/src/main.cpp)
