@@ -2,6 +2,8 @@
 
 ### By [SMB Robotics](https://smbrobotic.com)
 
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Smart Chair Posture Detection System 🪑 guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/smart-chair-posture-monitor/).
+
 An ESP32-based posture monitoring system that keeps track of how you sit. It uses **4 IR sensors** under the seat to check if you're sitting properly, an **ultrasonic sensor** on the backrest to measure your back posture, and a **buzzer** that alerts you the moment your posture goes bad. All the data gets pushed to **Firebase Firestore** in real-time so you can monitor it from anywhere.
 
 ---
@@ -421,3 +423,7 @@ If this project helped you, consider giving it a ⭐
 </div>
 
 [Project overview, pin assignments and setup notes](docs/project-overview.md)
+
+## Built by SMB Robotics
+
+This project was built and tested by [SMB Robotics](https://smbrobotic.com/), an engineering team in Pakistan. Browse more open builds in our [ESP32 project ideas we have actually built](https://smbrobotic.com/esp32-project-ideas/). Need a custom version? See our [custom robotics services](https://smbrobotic.com/custom-robotics-services/) and [custom PCB design services](https://smbrobotic.com/custom-pcb-design-services/).
